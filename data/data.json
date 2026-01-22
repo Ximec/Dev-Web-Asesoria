@@ -1,0 +1,34 @@
+{
+    "services": [
+      {
+        "icon": "assets/icons/civil.svg",
+        "title": "Derecho Civil",
+        "description": "Asesoría en contratos, obligaciones, responsabilidad civil y resolución de conflictos entre particulares."
+      },
+      {
+        "icon": "assets/icons/laboral.svg",
+        "title": "Derecho Laboral",
+        "description": "Orientación legal en despidos, liquidaciones, reclamaciones laborales y asesoría a empleadores."
+      },
+      {
+        "icon": "assets/icons/familia.svg",
+        "title": "Derecho de Familia",
+        "description": "Acompañamiento jurídico en divorcios, custodia, alimentos y procesos de familia."
+      },
+      {
+        "icon": "assets/icons/penal.svg",
+        "title": "Derecho Penal",
+        "description": "Defensa técnica y asesoría legal en procesos penales, con enfoque responsable y confidencial."
+      },
+      {
+        "icon": "assets/icons/comercial.svg",
+        "title": "Derecho Comercial",
+        "description": "Asesoría a empresas en contratos mercantiles, constitución y gestión legal de negocios."
+      },
+      {
+        "icon": "assets/icons/administrativo.svg",
+        "title": "Derecho Administrativo",
+        "description": "Orientación en trámites, procesos administrativos y actuaciones frente a entidades públicas."
+      }
+    ]
+  }
