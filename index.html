@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <!-- META -->
   <meta charset="UTF-8">
@@ -11,6 +12,7 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
 
   <!-- FAVICON (opcional) -->
   <!-- <link rel="icon" href="assets/icons/favicon.ico"> -->
@@ -22,51 +24,48 @@
   <header class="header">
     <div class="container header-content">
       <div class="logo">
-        <h2>Letty Campo</h2>
+        <a href="#inicio">
+          <img src="assets/images/logoLetty.jpg" alt="Letty Campo – Asesoría Jurídica">
+        </a>
       </div>
 
       <nav class="nav">
         <a href="#inicio">Inicio</a>
-        <a href="#areas">Áreas</a>
-        <a href="#proceso">Proceso</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <!-- ================= HERO ================= -->
-<section id="inicio" class="hero">
-  <div class="container hero-content">
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
 
-    <!-- TEXTO -->
-    <div class="hero-text">
-      <h1>Asesoría Jurídica Profesional y Confiable</h1>
-      <p>
-        Acompañamiento legal claro, ético y responsable para proteger
-        tus derechos y tomar decisiones seguras.
-      </p>
-      <a href="#contacto" class="btn-primary">
-        Solicitar asesoría
-      </a>
+      <!-- TEXTO -->
+      <div class="hero-text">
+        <h1>Asesoría Jurídica Profesional y Confiable</h1>
+        <p>
+          Acompañamiento legal claro, ético y responsable para proteger
+          tus derechos y tomar decisiones seguras.
+        </p>
+        <a href="#contacto" class="btn-primary">
+          Solicitar asesoría
+        </a>
+      </div>
+
+      <!-- IMAGEN -->
+      <div class="hero-image">
+        <div class="hero-image-frame">
+          <img src="assets/images/abogadaLety5.png" alt="Abogada profesional en su despacho jurídico">
+        </div>
+      </div>
+
     </div>
+  </section>
 
-    <!-- IMAGEN -->
-  <div class="hero-image">
-    <div class="hero-image-frame">
-    <img 
-      src="assets/images/abogadaLety5.png" 
-      alt="Abogada profesional en su despacho jurídico">
-  </div>
-  </div>
-
-  </div>
-</section>
-
-
-<!-- ================= PROCESO ================= -->
+  <!-- ================= PROCESO ================= -->
   <section id="proceso" class="process">
     <div class="container">
-      <h2>Nuestro proceso de asesoría</h2>
+      <h2 class="title">Nuestro proceso de asesoría</h2>
 
       <ol class="process-list">
         <li>
@@ -90,29 +89,29 @@
   </section>
 
   <!-- ================= PROPUESTA DE VALOR ================= -->
-<section class="value">
-  <div class="container value-content">
-    <h2>Soluciones legales claras para decisiones seguras</h2>
-    <p>
-      Brindamos orientación jurídica personalizada, basada en el análisis
-      responsable de cada caso y en una comunicación transparente.
-    </p>
+  <section class="value">
+    <div class="container value-content">
+      <h2 class="title">Soluciones legales claras para decisiones seguras</h2>
+      <p>
+        Brindamos orientación jurídica personalizada, basada en el análisis
+        responsable de cada caso y en una comunicación transparente.
+      </p>
 
-    <!-- VIDEO -->
-    <div class="value-video">
-      <iframe width="560" height="315" 
-      src="https://www.youtube.com/embed/DsSq9iN_Fuo?si=5-ZVz6kKMFCYkhhh" 
-      title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <!-- VIDEO -->
+      <div class="value-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/DsSq9iN_Fuo?si=5-ZVz6kKMFCYkhhh"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
     </div>
-
-  </div>
-</section>
+  </section>
 
   <!-- ================= ÁREAS DE PRÁCTICA ================= -->
   <section id="areas" class="services">
     <div class="container">
-      <h2>Áreas de práctica</h2>
+      <h2 class="title">Áreas de práctica</h2>
 
       <!-- Contenido dinámico desde data.json -->
       <div id="services-container" class="services-grid">
@@ -120,8 +119,6 @@
       </div>
     </div>
   </section>
-
-  
 
   <!-- ================= DIFERENCIADORES ================= -->
   <section class="benefits">
@@ -136,10 +133,37 @@
   <!-- ================= CTA / CONTACTO ================= -->
   <section id="contacto" class="cta">
     <div class="container">
-      <h2>¿Necesitas orientación legal?</h2>
+      <h2 class="title">¿Necesitas orientación legal?</h2>
       <p>
         Agenda una consulta y recibe asesoría jurídica profesional.
       </p>
+
+      <div class="box-container">
+        <a href="https://wa.me/573128622945" target="_blank" class="box">
+          <i class="fab fa-whatsapp"></i>
+          <h4>WhatsApp</h3>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61557062733690" target="_blank" class="box">
+          <i class="fab fa-facebook"></i>
+          <h4>Facebook</h3>
+        </a>
+        <a href="https://www.instagram.com/golden_panda_6/" target="_blank" class="box">
+          <i class="fab fa-instagram"></i>
+          <h4>Instagram</h3>
+        </a>
+        <a href="https://www.tiktok.com/@goldenpanda_6" target="_blank" class="box">
+          <i class="fab fa-tiktok"></i>
+          <h4>Tik Tok</h3>
+        </a>
+        <a href="https://github.com/JUANZARTA" target="_blank" class="box">
+          <i class="fab fa-github"></i>
+          <h4>GitHub</h3>
+        </a>
+        <a href="https://www.youtube.com/channel/UCw4rNkcmYE79flslT1aB9RA" target="_blank" class="box">
+          <i class="fab fa-youtube"></i>
+          <h4>Youtube</h3>
+        </a>
+      </div>
 
       <!-- OPCIÓN SIMPLE -->
       <a href="mailto:contacto@asesoriajuridica.com" class="btn-primary">
@@ -176,4 +200,5 @@
   <script src="js/script.js"></script>
 
 </body>
+
 </html>
