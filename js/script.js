@@ -27,27 +27,32 @@ document.addEventListener("DOMContentLoaded", () => {
      RENDER SERVICES
   ========================= */
   function renderServices(services) {
-    const container = document.getElementById("services-container");
-  
-    if (!container || !services || services.length === 0) {
-      showServiceError();
-      return;
-    }
-  
-    services.forEach(service => {
-      const card = document.createElement("article");
-      card.classList.add("card");
-  
-      card.innerHTML = `
-        <img src="${service.icon}" alt="${service.title}">
-        <h3>${service.title}</h3>
-        <p>${service.description}</p>
-      `;
-  
-      container.appendChild(card);
-    });
+  const container = document.getElementById("services-container");
+
+  if (!container || !services || services.length === 0) {
+    showServiceError();
+    return;
   }
-  
+
+  container.innerHTML = ""; // limpia antes de renderizar
+
+  services.forEach(service => {
+    const card = document.createElement("article");
+    card.classList.add("service-card");
+
+    card.innerHTML = `
+      <img src="${service.icon}" alt="${service.title}">
+      <h3>${service.title}</h3>
+      <p>${service.description}</p>
+      <a href="#contacto" class="btn-primary">  
+        Solicitar
+      </a>
+    `; /* boton en card*/
+
+    container.appendChild(card);
+  });
+}
+
   /* =========================
      ERROR HANDLER
   ========================= */

@@ -293,6 +293,31 @@ a {
 .card p {
   color: var(--color-muted);
 }
+/* boton en card*/
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-btn {
+  margin-top: 1.5rem;
+  align-self: flex-start;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-primary);
+  position: relative;
+}
+
+.service-btn::after {
+  content: "→";
+  margin-left: 6px;
+  transition: transform 0.3s ease;
+}
+
+.service-btn:hover::after {
+  transform: translateX(4px);
+}
 
 /* =========================
      PROCESS
@@ -391,12 +416,12 @@ a {
 }
 
 .box-container .box i:hover {
-  color: var(--color-secundario2);
+  color: var(--color-secundary);
 }
 
 /* Texto dentro de las cajas */
 .box-container .box h3:hover {
-  color: var(--color-secundario);
+  color: var(--color-secundary);
 }
 
 /* Agradecimiento */
@@ -479,6 +504,10 @@ a {
     justify-content: space-between;
     align-items: center;
     text-align: left;
+  }
+  .service-btn {
+    align-self: center;
+    margin-top: 2rem;
   }
 
 
